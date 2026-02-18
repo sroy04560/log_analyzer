@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg
+.gen_ai/
+uv.lock
+*.eggs/
+dist/
+build/
+*.egg-info/
+*.eggs/
+*.env/
+.env/
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Other
+*.sqlite3
+*.db
+*.bak
+*.tmp
+
+# Ignore assets and data folders (if large or generated)
+assets/
+data/
+
+# Ignore setup folders (if used for temp or build)
+setup/
+
+# Ignore movie-recommender data
+
+
+# Ignore pyproject.toml lock files
+poetry.lock
+Pipfile.lock
+
+# Ignore notebook outputs
+*.out
+
+# Ignore test outputs
+*.pytest_cache/
+
+# Ignore temporary files
+~*
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# Ignore backups
+*.bak
+
+# Ignore coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache/
+
+# Ignore docker files
+*.dockerfile
+Dockerfile*
+
+# Ignore node modules (if any JS/TS)
+node_modules/
+
+# Ignore compiled files
+*.so
+*.dll
+*.exe
+*.out
+*.app
+
+# Ignore old files
+old/
+
+# Ignore sandbox folders
+sandbox/
+
+# Ignore memory folders
+memory/
